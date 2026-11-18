@@ -58,7 +58,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280046,
@@ -114,7 +115,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280054,
@@ -170,7 +172,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280043,
@@ -226,7 +229,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280048,
@@ -282,7 +286,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280055,
@@ -338,7 +343,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280044,
@@ -394,7 +400,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280051,
@@ -450,7 +457,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280058,
@@ -506,7 +514,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280045,
@@ -562,7 +571,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280052,
@@ -618,7 +628,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280060,
@@ -674,7 +685,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280047,
@@ -730,7 +742,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280056,
@@ -786,7 +799,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -865,7 +879,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280049,
@@ -921,7 +936,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280059,
@@ -977,7 +993,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280067,
@@ -1033,7 +1050,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280050,
@@ -1089,7 +1107,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280062,
@@ -1145,7 +1164,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280069,
@@ -1201,7 +1221,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280053,
@@ -1257,7 +1278,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280064,
@@ -1313,7 +1335,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280072,
@@ -1369,7 +1392,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280057,
@@ -1425,7 +1449,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -1501,7 +1526,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280078,
@@ -1557,7 +1583,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280061,
@@ -1613,7 +1640,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280071,
@@ -1669,7 +1697,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -1738,7 +1767,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280063,
@@ -1794,7 +1824,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280074,
@@ -1850,7 +1881,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280082,
@@ -1906,7 +1938,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -1975,7 +2008,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280076,
@@ -2031,7 +2065,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280085,
@@ -2087,7 +2122,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280070,
@@ -2143,7 +2179,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280080,
@@ -2199,7 +2236,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280090,
@@ -2255,7 +2293,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280073,
@@ -2311,7 +2350,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280083,
@@ -2367,7 +2407,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280091,
@@ -2423,7 +2464,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280075,
@@ -2479,7 +2521,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280086,
@@ -2535,7 +2578,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280094,
@@ -2591,7 +2635,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280077,
@@ -2647,7 +2692,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280089,
@@ -2703,7 +2749,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280097,
@@ -2759,7 +2806,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280081,
@@ -2815,7 +2863,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280093,
@@ -2871,7 +2920,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280102,
@@ -2927,7 +2977,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -3010,7 +3061,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280096,
@@ -3066,7 +3118,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280103,
@@ -3122,7 +3175,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280087,
@@ -3178,7 +3232,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280099,
@@ -3234,7 +3289,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280105,
@@ -3290,7 +3346,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280088,
@@ -3346,7 +3403,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280101,
@@ -3402,7 +3460,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280108,
@@ -3458,7 +3517,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280092,
@@ -3514,7 +3574,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -3589,7 +3650,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280114,
@@ -3645,7 +3707,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280095,
@@ -3701,7 +3764,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280106,
@@ -3757,7 +3821,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280115,
@@ -3813,7 +3878,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280098,
@@ -3869,7 +3935,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280110,
@@ -3925,7 +3992,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280118,
@@ -3981,7 +4049,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280100,
@@ -4037,7 +4106,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280113,
@@ -4093,7 +4163,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280121,
@@ -4149,7 +4220,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280107,
@@ -4205,7 +4277,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280117,
@@ -4261,7 +4334,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280126,
@@ -4317,7 +4391,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280109,
@@ -4373,7 +4448,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280119,
@@ -4429,7 +4505,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280127,
@@ -4485,7 +4562,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280111,
@@ -4541,7 +4619,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280122,
@@ -4597,7 +4676,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280130,
@@ -4653,7 +4733,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280112,
@@ -4709,7 +4790,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280125,
@@ -4765,7 +4847,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -4852,7 +4935,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280116,
@@ -4908,7 +4992,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280128,
@@ -4964,7 +5049,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280138,
@@ -5020,7 +5106,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280120,
@@ -5076,7 +5163,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280133,
@@ -5132,7 +5220,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280139,
@@ -5188,7 +5277,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280123,
@@ -5244,7 +5334,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280135,
@@ -5300,7 +5391,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280142,
@@ -5356,7 +5448,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -5431,7 +5524,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280137,
@@ -5487,7 +5581,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280145,
@@ -5543,7 +5638,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280129,
@@ -5599,7 +5695,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280141,
@@ -5655,7 +5752,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280150,
@@ -5711,7 +5809,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280131,
@@ -5767,7 +5866,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280144,
@@ -5823,7 +5923,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280151,
@@ -5879,7 +5980,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280134,
@@ -5935,7 +6037,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280147,
@@ -5991,7 +6094,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280154,
@@ -6047,7 +6151,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280136,
@@ -6103,7 +6208,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280149,
@@ -6159,7 +6265,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -6238,7 +6345,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280140,
@@ -6294,7 +6402,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280153,
@@ -6350,7 +6459,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280156,
@@ -6406,7 +6516,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280143,
@@ -6462,7 +6573,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280159,
@@ -6518,7 +6630,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280158,
@@ -6574,7 +6687,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280146,
@@ -6630,7 +6744,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280162,
@@ -6686,7 +6801,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280161,
@@ -6742,7 +6858,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280148,
@@ -6798,7 +6915,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280164,
@@ -6854,7 +6972,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280167,
@@ -6910,7 +7029,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280152,
@@ -6966,7 +7086,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280166,
@@ -7022,7 +7143,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -7102,7 +7224,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280157,
@@ -7158,7 +7281,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280168,
@@ -7214,7 +7338,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280172,
@@ -7270,7 +7395,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -7339,7 +7465,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280171,
@@ -7395,7 +7522,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280174,
@@ -7451,7 +7579,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280163,
@@ -7507,7 +7636,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280175,
@@ -7563,7 +7693,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280179,
@@ -7619,7 +7750,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -7690,7 +7822,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280177,
@@ -7746,7 +7879,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280180,
@@ -7802,7 +7936,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280169,
@@ -7858,7 +7993,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280181,
@@ -7914,7 +8050,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280182,
@@ -7970,7 +8107,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280173,
@@ -8026,7 +8164,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280184,
@@ -8082,7 +8221,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280185,
@@ -8138,7 +8278,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280176,
@@ -8194,7 +8335,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280186,
@@ -8250,7 +8392,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280190,
@@ -8306,7 +8449,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280178,
@@ -8362,7 +8506,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 1537,
                 "updated_by": 1537,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -8440,7 +8585,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280191,
@@ -8496,7 +8642,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280183,
@@ -8552,7 +8699,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280192,
@@ -8608,7 +8756,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280194,
@@ -8664,7 +8813,8 @@ const data = [
                 "owner": 1493,
                 "created_by": 300,
                 "updated_by": 300,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280187,
@@ -8720,7 +8870,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -8791,7 +8942,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
@@ -8857,7 +9009,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             },
             {
                 "id": 280188,
@@ -8913,7 +9066,8 @@ const data = [
                 "owner": 1493,
                 "created_by": null,
                 "updated_by": null,
-                "tagged_categories": []
+                "tagged_categories": [],
+                "is_dish_rewards_enabled": false
             }
         ],
         "available_items": [
